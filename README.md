@@ -2,7 +2,7 @@
 
 ### An Interactive Learning Simulator Exploring the ELIZA Effect
 
-**Demo Video:** [Link to be added]
+**Demo Video:** https://drive.google.com/file/d/1_6SSLMfymVL7hRaArowsI0v83mSNUOhi/view?usp=sharing
 
 **Course:** CISC 121  
 **Developer:** Nandana Vinodkumar  
